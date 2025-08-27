@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ebook Website</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3">
+      <div class="container">
+        <a href="/index.html" class="navbar-brand">
+          <img src="./images/logo.png" alt="" width="225" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="./index.html" class="nav-link fw-semibold">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#details" class="nav-link fw-semibold">Details</a>
+            </li>
+            <li class="nav-item">
+              <a
+                href="./contact.html"
+                class="my-btn btn btn-outline-light fw-semibold mx-lg-4"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Header -->
+    <header id="header">
+      <!-- Hero -->
+      <div class="hero text-white pb-4 mb-5">
+        <div class="container-xl">
+          <div class="row">
+            <div class="col-12">
+              <h1>Contact Information</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Main -->
+    <main>
+      <!-- Contact Form -->
+      <section class="contact bg-light pb-4">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <form>
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control form-control-lg"
+                    name="name"
+                    placeholder="Name"
+                  />
+                </div>
+                <div class="mb-3">
+                  <input
+                    type="email"
+                    class="form-control form-control-lg"
+                    name="email"
+                    placeholder="Email"
+                  />
+                </div>
+                <div class="mb-3">
+                  <textarea
+                    class="form-control form-control-lg"
+                    name="message"
+                    rows="6"
+                    placeholder="Message"
+                  ></textarea>
+                </div>
+                <div class="d-grid">
+                  <button type="submit" class="btn my-btn-2 text-white mt-3">
+                    Submit
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Map -->
+      <section class="location my-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-10 offset-1">
+              <h3>Our Location</h3>
+              <p class="mb-4">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
+                quasi odit modi omnis, eveniet alias mollitia suscipit
+                repudiandae commodi unde! Iure et corporis minima laudantium!
+                Minima voluptatem deleniti vel harum?
+              </p>
+              <div class="map">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110502.61185077531!2d31.1760624430897!3d30.059611343045272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583fa60b21beeb%3A0x79dfb296e8423bba!2sCairo%2C%20Cairo%20Governorate%2C%20Egypt!5e0!3m2!1sen!2ssa!4v1756333472956!5m2!1sen!2ssa"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+      <!-- Social -->
+      <section class="social text-bg-dark py-5">
+        <div class="container">
+          <div class="row d-flex justify-content-center align-items-center">
+            <div class="col-md-6 text-center fs-4">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Aperiam, sapiente!
+              </p>
+              <div class="social-icons d-flex justify-content-center gap-4">
+                <i class="fab fa-facebook fa-2x"></i>
+                <i class="fab fa-twitter fa-2x"></i>
+                <i class="fab fa-instagram fa-2x"></i>
+                <i class="fab fa-linkedin fa-2x"></i>
+                <i class="fab fa-pinterest fa-2x"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="footer-bot border-top bg-dark text-white py-4">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-8">
+              <ul class="nav">
+                <li class="nav-item">
+                  <a href="./index.html" class="nav-link link-light">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#details" class="nav-link link-light">Details</a>
+                </li>
+                <li class="nav-item">
+                  <a href="./contact.html" class="nav-link link-light"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-md-4 d-flex align-items-center justify-content-end">
+              <p class="d-none d-md-block mb-0">
+                Copyright &copy; Blog Mastery 2023
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
